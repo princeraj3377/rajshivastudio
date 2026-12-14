@@ -38,26 +38,31 @@ videos:
     tag: Documentary Editing
     link: https://youtu.be/Hlq2unt9JH0
     youtube_id: Hlq2unt9JH0
-    description: Documentary-style edit weaving archival clips, news footage and
-      motion titles into a clear, information-heavy story that keeps moving.
+    description: >-
+      Documentary-style edit weaving archival clips, news footage and motion
+      titles into a clear, information-heavy story that keeps moving.
   - title: 17 Crore Ki Shaadi Thi… Par Dulha Wapas Nahi Aaya
     category: youtube
     tag: Story / True Crime
     link: https://youtu.be/q8fBy6NPPN8
     youtube_id: q8fBy6NPPN8
-    description: Suspense-driven true crime edit — layered sound design, tight
-      reveals and cliffhanger pacing that hold viewers to the final twist.
-  - title: "दुर्लभ कश्यप : महाकाल का नाम लेकर अपराध करने वाले गैंगस्टर की खौफनाक
-      कहानी || Durlabh Kashyap"
+    description: >-
+      Suspense-driven true crime edit — layered sound design, tight reveals and
+      cliffhanger pacing that hold viewers to the final twist.
+  - title: >-
+      दुर्लभ कश्यप : महाकाल का नाम लेकर अपराध करने वाले गैंगस्टर की खौफनाक कहानी
+      || Durlabh Kashyap
     category: youtube
     tag: YouTube
     link: https://youtu.be/9bpVjwOv70Y?si=2OJDRi-yiUPUpVVB
     image: /blog-images/download.jpg
-    description: Edited this YouTube documentary for Rajshiva Studio, focusing on
-      cinematic storytelling, smooth cuts, engaging pacing, sound design,
-      background music, visual transitions, text animations, and supporting
-      visuals to create an immersive viewing experience.
-  - title: CID के इन 20 एक्टर्स को आज देखकर हैरान हो जाएंगे आप 😳 || CID Cast Then &
+    description: >-
+      Edited this YouTube documentary for Rajshiva Studio, focusing on cinematic
+      storytelling, smooth cuts, engaging pacing, sound design, background
+      music, visual transitions, text animations, and supporting visuals to
+      create an immersive viewing experience.
+  - title: >-
+      CID के इन 20 एक्टर्स को आज देखकर हैरान हो जाएंगे आप 😳 || CID Cast Then &
       Now
     category: youtube
     tag: "Youtube "
@@ -74,3 +79,23 @@ videos:
 
       इस वीडियो में हमने इसी सवाल पर बात की है—कैसे किसी भी आंदोलन को समझने से
       पहले उसकी असली वजह, अलग-अलग पक्षों और उपलब्ध तथ्यों को देखना ज़रूरी है।
+  - title: >-
+      बिना शादी के ही माँ बन गई थी बॉलीवुड की ये 10 बड़ी अभिनेत्री 😳 || Alia
+      Bhatt || Twinkle Khanna
+    category: youtube
+    tag: Bollywood
+    link: https://www.youtube.com/watch?v=c_Odc-p0SxU
+    youtube_id: c_Odc-p0SxU
+    description: >-
+      A Hindi Bollywood countdown featuring 10 actresses, edited for BioGraphy
+      With Ankit.
+  - title: >-
+      पंजाब के 10 सबसे कुख्यात और खतरनाक गैंगस्टर 😳 || Lawrence Bishnoi ||
+      Sukha Kahlon || Kala Jathedi
+    category: youtube
+    tag: Crime Documentary
+    link: https://www.youtube.com/watch?v=0i5-ZwrC5Lo
+    youtube_id: 0i5-ZwrC5Lo
+    description: >-
+      A Hindi true-crime documentary on organized crime in Punjab, edited for
+      BioGraphy With Ankit.
